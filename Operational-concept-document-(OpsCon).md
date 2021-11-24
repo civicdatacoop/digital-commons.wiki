@@ -3,7 +3,7 @@ Digital Commons is a data management system for public use developed and maintai
 
 ## Concepts for the proposed system
 ### General
-The web application has two parts (mods) - the administration interface and the user interface. The administrator interface allows the management of web application content, whereas the user interface is what users can see (user = anonymous people accessing the website, like the broad public).
+The web application has two parts (mods) - the administration interface and the user interface. The administrator interface allows the management of web application content, whereas the user interface is what users can see (user = anonymous people accessing the website, like the broad public). Generally, the administrator interface provides functionality for creating, editing and deleting entities. At the same time, the user interface provides functionality to view entities only.
 
 [[https://github.com/civicdatacoop/digital-commons/blob/main/docs/dc_raw_comp.png|alt=logic]]
 
@@ -11,10 +11,12 @@ The application mainly works as a generic database (represented by file store, d
 
 [[https://github.com/civicdatacoop/digital-commons/blob/main/docs/dc_overall.png|alt=overall]]
 
-Data Catalogue is the central entity of the system; it describes data stored in various databases (like files, relational database tables, time series, etc.). Data description includes details related to the database entity (including the date and time of the file creation, the file extension and suggested software for interpretation, the structure of the database table, like what each column means or similar specific information). It also contains information about the license and additional information (like blog posts relevant to given matters, tags definition, expert opinion, author, maintainer). Each data set can be composed of multiple entities - each with its metadata described above.
+Data Catalogue is the central entity of the system; it describes data stored in various databases (like files, relational database tables, time series, etc.). Data description includes details related to the database entity (including the date and time of the file creation, the file extension and suggested software for interpretation, the structure of the database table, like what each column means or similar specific information). It also contains information about the license and additional information (like blog posts relevant to given matters, tags definition, expert opinion, author, maintainer). All data set can be composed of multiple entities - each with its metadata described above.
 
 Data Catalogue can describe concrete data stored in the system database and external entities (available on request or only indirectly). In addition, items in Data Catalogue can be linked with Code Repository (for example, to show how synthetic data are generated or how external entities are processed).
 
-Data Catalogue user interface allows to download data (if possible), visualize data using various graphics techniques (2D/3D charts), show geographical location, see the data content (for example, table with data, preview), generate links to share data. It also supports advanced search techniques, sorting techniques and filters.
+Data Catalogue user interface allows downloading data (if possible), visualizing data using various graphics techniques (2D/3D charts), showing geographical location, browsing the data content (for example, table with data, preview), generating links to share data. It also supports advanced search techniques, sorting techniques and filters.
 
-Data Catalogue admin interface allows to upload data directly from the browser or create a placeholder for data (later uploaded using a different way, which is particularly useful for large files).
+Data Catalogue admin interface allows uploading data directly from the browser or creating a placeholder for data (uploaded using a different way, which is particularly useful for large files). In addition, it provides a standard intuitive form for describing data (with template options, like open-source licenses), selecting tags, (pre)configuration for data visualization, etc. Equivalent options are available when editing data stored as a database table (relation database-like logic). In addition, the interface for a definition and description of attributes and relations is available, and the interface for injecting data. 
+
+
