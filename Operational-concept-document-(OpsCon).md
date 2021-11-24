@@ -24,8 +24,7 @@ TBD
 
 ## Current system or situation
 ### General
-The Digital Common system is not yet created. This paper presents a concept of what the system should do. The primary motivation for the system is to have publicly available data related to healthcare in the Liverpool region. The closest systems are [London Datastore]
-(https://data.london.gov.uk), [Data.gov.au](https://data.gov.au) (and the whole [CKAN](https://ckan.org/) ecosystem).
+The Digital Common system is not yet created. This paper presents a concept of what the system should do. The primary motivation for the system is to have publicly available data related to healthcare in the Liverpool region. The closest systems are [London Datastore](https://data.london.gov.uk), [Data.gov.au](https://data.gov.au) (and the whole [CKAN](https://ckan.org/) ecosystem).
 
 ## Concepts for the proposed system
 ### General
@@ -52,3 +51,33 @@ The user interface for the Blog allows browsing images easily and downloading at
 Code Repository is the in-place representation of selected git packages (stored probably on GitHub or a similar system like GitLab). Visualization of code and structure of repositories follows the logic of standard code managers. Moreover, each file in the repository can be linked to other system components (Blog, Data Catalogue). The administrator interface has to allow to connect new repository from the external git repository into the system. The user interface follows standard project management logic.
 
 Databases are the internal entity that represents various data types, mainly relational database and file storage. The user interface does not allow direct access (which is available only through Data Catalogue). Admin interface allows modification and insertion of data entities (like database tables and files). It also provides a way to link created datasets with Data Catalogue and allows exploring existing data. Also, support for uploading large files from external entities is available.
+
+
+
+
+-----------------------------
+
+
+
+WHO, HOW, WHAT
+
+Smart sorting
+Smart searching for data
+Table visualization, if possible.
+Description of datasets, license
+Advance features for data visualization (many graph types, portions, time series, xy-dependency)
+Geographical location visualization (and 2D maps)
+Various data types (Excel, CSV, netCDF, shapefile, other binary formats)
+Blog system included (with tags and multiple categories, categories behaves as pages)
+Tool for simple data cataloguing (describing of tables that are available)
+Possibility to easily reference pages (mutually)
+Code visualisation tools
+Users rings (moderators, administrators, public) ??
+Files repository
+Interface for synthetized data (specification)
+Inteface for speaking with experts for each dataset
+Image management (WYSWYG)
+
+Tag structure (multiple tags, description) & many types of tags
+Groups can be described/dependant on other group(s)
+Datasets are categorized by (multiple) various groups
