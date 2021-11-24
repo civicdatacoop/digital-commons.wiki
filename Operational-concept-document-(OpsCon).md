@@ -52,32 +52,6 @@ Code Repository is the in-place representation of selected git packages (stored 
 
 Databases are the internal entity that represents various data types, mainly relational database and file storage. The user interface does not allow direct access (which is available only through Data Catalogue). Admin interface allows modification and insertion of data entities (like database tables and files). It also provides a way to link created datasets with Data Catalogue and allows exploring existing data. Also, support for uploading large files from external entities is available.
 
+Another important entity of the system is a tag. There are reserved system tags and user-defined tags (both with slightly different meanings). System tags work as categories for data or blog articles. User-defined tags work as a simple category that allows sorting similar data sets or blog posts. Every system tag has its name and description, also (optionally) a parent tag (optionally), so tags form a hierarchy. A user-defined tag has just name and description attributes.
 
-
-
------------------------------
-
-
-
-WHO, HOW, WHAT
-
-Smart sorting
-Smart searching for data
-Table visualization, if possible.
-Description of datasets, license
-Advance features for data visualization (many graph types, portions, time series, xy-dependency)
-Geographical location visualization (and 2D maps)
-Various data types (Excel, CSV, netCDF, shapefile, other binary formats)
-Blog system included (with tags and multiple categories, categories behaves as pages)
-Tool for simple data cataloguing (describing of tables that are available)
-Possibility to easily reference pages (mutually)
-Code visualisation tools
-Users rings (moderators, administrators, public) ??
-Files repository
-Interface for synthetized data (specification)
-Inteface for speaking with experts for each dataset
-Image management (WYSWYG)
-
-Tag structure (multiple tags, description) & many types of tags
-Groups can be described/dependant on other group(s)
-Datasets are categorized by (multiple) various groups
+The user interface interprets system tags as categories for entities and sorts entities by categories (system tags), lists system tags on a separate page, and browse them. Whereas user-defined tags are just a way to classify entities, they allow listing entities having the same tag (but there is no separate page with all user-defined tags hierarchy). The admin interface provides standard create, update and delete operations for both system and user-defined tags.
