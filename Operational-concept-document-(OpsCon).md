@@ -1,3 +1,22 @@
+# Operational concept document (OpsCon)
+
+## Scope
+### General
+This document follows the ISO/IEC/IEEE 29148:2018(E) standard for Operational concept document (OpsCon) definition (see Appendix 2).
+
+Author: David Salac
+
+Version: 0.0.1
+
+### Identification
+This document defines the Digital Common project (and envisioned web application that is the primary project outcome). 
+
+### Document overview
+This document mainly describes what the envisioned application (Digital Common) does (not how) and defines all main supported features. It is the reference point for other required requirements documents. Things are described in a natural language so everyone can read this document (without any special technical knowledge). This document is meant to be publicly available (and does not require any level of protection). The document aims to communicate the user’s needs and expectations of the proposed system to the acquirer and supplier.
+
+### Referenced documents
+TBD
+
 ### System overview
 Digital Commons is a data management system for public use developed and maintained by the University of Liverpool. The main goal of the project is to provide access to various data sets related to healthcare. Data sources are supposed to be associated with the Liverpool city region (although not exclusively). From the technical perspective, it is a web application that everyone can access and see data sets in a simple, human-readable way, download them and use them under a specific license related to a particular data set. 
 
@@ -26,4 +45,3 @@ The user interface for the Blog allows browsing images easily and downloading at
 Code Repository is the in-place representation of selected git packages (stored probably on GitHub or a similar system like GitLab). Visualization of code and structure of repositories follows the logic of standard code managers. Moreover, each file in the repository can be linked to other system components (Blog, Data Catalogue). The administrator interface has to allow to connect new repository from the external git repository into the system. The user interface follows standard project management logic.
 
 Databases are the internal entity that represents various data types, mainly relational database and file storage. The user interface does not allow direct access (which is available only through Data Catalogue). Admin interface allows modification and insertion of data entities (like database tables and files). It also provides a way to link created datasets with Data Catalogue and allows exploring existing data. Also, support for uploading large files from external entities is available.
-
