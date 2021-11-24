@@ -19,4 +19,7 @@ Data Catalogue user interface allows downloading data (if possible), visualizing
 
 Data Catalogue admin interface allows uploading data directly from the browser or creating a placeholder for data (uploaded using a different way, which is particularly useful for large files). In addition, it provides a standard intuitive form for describing data (with template options, like open-source licenses), selecting tags, (pre)configuration for data visualization, etc. Equivalent options are available when editing data stored as a database table (relation database-like logic). In addition, the interface for a definition and description of attributes and relations is available, and the interface for injecting data. 
 
+The Blog component is the standard blogging platform that allows publishing articles. Each post has its author(s), tags, links to related entities in Data Catalogue (if applicable), publication date (and modification date). Blog posts are the composition of text and images, figures and other files. 
+
+The user interface for the blog allows browsing images easily and downloading attached files, see tags, authors (and all standard meta-entities). The admin interface allows uploading various types of files related to post, referencing other files in the Data Catalogue, adding and defining tags, authors and external links (some standard WYSWYG editor needs to be in use for text editing). Also, templates for specific content need to be ready (like photo galleries, literature references and similar).
 
