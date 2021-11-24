@@ -13,4 +13,8 @@ The application mainly works as a generic database (represented by file store, d
 
 Data Catalogue is the central entity of the system; it describes data stored in various databases (like files, relational database tables, time series, etc.). Data description includes details related to the database entity (including the date and time of the file creation, the file extension and suggested software for interpretation, the structure of the database table, like what each column means or similar specific information). It also contains information about the license and additional information (like blog posts relevant to given matters, tags definition, expert opinion, author, maintainer). Each data set can be composed of multiple entities - each with its metadata described above.
 
-Data Catalogue interface allows to download data (if possible), visualize data using various graphics techniques (2D/3D charts, maps), see the data content (for example, table with data, preview), generate links to share data. It also supports advanced search techniques, sorting techniques and filters.
+Data Catalogue can describe concrete data stored in the system database and external entities (available on request or only indirectly). In addition, items in Data Catalogue can be linked with Code Repository (for example, to show how synthetic data are generated or how external entities are processed).
+
+Data Catalogue user interface allows to download data (if possible), visualize data using various graphics techniques (2D/3D charts), show geographical location, see the data content (for example, table with data, preview), generate links to share data. It also supports advanced search techniques, sorting techniques and filters.
+
+Data Catalogue admin interface allows to upload data directly from the browser or create a placeholder for data (later uploaded using a different way, which is particularly useful for large files).
