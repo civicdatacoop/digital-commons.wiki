@@ -26,6 +26,14 @@ TBD
 ### General
 The Digital Common system is not yet created. This paper presents a concept of what the system should do. The primary motivation for the system is to have publicly available data related to healthcare in the Liverpool region. The closest systems are [London Datastore](https://data.london.gov.uk), [Data.gov.au](https://data.gov.au) (and the whole [CKAN](https://ckan.org/) ecosystem).
 
+## Justification for and nature of changes
+### General
+TBD
+### Justification for changes
+TBD
+### Description of desired changes
+TBD
+
 ## Concepts for the proposed system
 ### General
 The web application has two parts (mods) - the administration interface and the user interface. The administrator interface allows the management of web application content, whereas the user interface is what users can see (user = anonymous people accessing the website, like the broad public). Generally, the administrator interface provides functionality for creating, editing and deleting entities. At the same time, the user interface provides functionality to view entities only.
