@@ -33,6 +33,9 @@ There is currently no such system as Digital Commons available in the Liverpool 
 ### Justification for changes
 The general public has the right to have information that is related to their health. Also, researchers and experts need to have data quickly to do their work efficiently. Many organizations would appreciate having a unified interface for their data (an advantage of Digital Commons). Other big cities already have systems like this (for example, London or Manchester). The existence of such systems in different locations creates natural pressure in the Liverpool region.
 
+### Description of desired changes
+Digital Commons represent the system that would change the current undesirable state. It is the revolution in the way of accessing public data related to health and the Liverpool City Region. The system can provide access to various data sets in one place, a simple way to visualize data in-place, download datasets, expert opinions, blog posts and many other features typical for a data management system.
+
 ## Concepts for the proposed system
 ### General
 The web application has two parts (mods) - the administration interface and the user interface. The administrator interface allows the management of web application content, whereas the user interface is what users can see (user = anonymous people accessing the website, like the broad public). Generally, the administrator interface provides functionality for creating, editing and deleting entities. At the same time, the user interface provides functionality to view entities only.
@@ -62,5 +65,3 @@ Databases are the internal entity that represents various data types, mainly rel
 Another important entity of the system is a tag. There are reserved system tags and user-defined tags (both with slightly different meanings). System tags work as categories for data or blog articles. User-defined tags work as a simple category that allows sorting similar data sets or blog posts. Every system tag has its name and description, also (optionally) a parent tag (optionally), so tags form a hierarchy. A user-defined tag has just name and description attributes.
 
 The user interface interprets system tags as categories for entities and sorts entities by categories (system tags), lists system tags on a separate page, and browse them. Whereas user-defined tags are just a way to classify entities, they allow listing entities having the same tag (but there is no separate page with all user-defined tags hierarchy). The admin interface provides standard create, update and delete operations for both system and user-defined tags.
-
-
