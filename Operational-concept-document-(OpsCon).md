@@ -6,6 +6,8 @@ This document follows the ISO/IEC/IEEE 29148:2018(E) standard for Operational co
 
 Author: David Salac
 
+Organization: Liverpool City Region Civic Data Cooperative (University of Liverpool)
+
 Version: 0.0.1
 
 ### Identification
@@ -19,6 +21,11 @@ Digital Commons is a data management system for public use developed and maintai
 
 ### Referenced documents
 TBD
+
+## Current system or situation
+### General
+The Digital Common system is not yet created. This paper presents a concept of what the system should do. The primary motivation for the system is to have publicly available data related to healthcare in the Liverpool region. The closest systems are [London Datastore]
+(https://data.london.gov.uk), [Data.gov.au](https://data.gov.au) (and the whole [CKAN](https://ckan.org/) ecosystem).
 
 ## Concepts for the proposed system
 ### General
@@ -45,4 +52,3 @@ The user interface for the Blog allows browsing images easily and downloading at
 Code Repository is the in-place representation of selected git packages (stored probably on GitHub or a similar system like GitLab). Visualization of code and structure of repositories follows the logic of standard code managers. Moreover, each file in the repository can be linked to other system components (Blog, Data Catalogue). The administrator interface has to allow to connect new repository from the external git repository into the system. The user interface follows standard project management logic.
 
 Databases are the internal entity that represents various data types, mainly relational database and file storage. The user interface does not allow direct access (which is available only through Data Catalogue). Admin interface allows modification and insertion of data entities (like database tables and files). It also provides a way to link created datasets with Data Catalogue and allows exploring existing data. Also, support for uploading large files from external entities is available.
-
