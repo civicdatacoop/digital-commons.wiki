@@ -9,6 +9,8 @@ The web application has two parts (mods) - the administration interface and the 
 
 The application mainly works as a generic database (represented by file store, data entities using various data systems, etc.) and data catalogue describing these entities. However, it also supports additional functionality, like blog management, a code repository interface, and cataloguing external data sources (specifications without access to underpinning data sources). 
 
+[[https://github.com/civicdatacoop/digital-commons/blob/main/docs/dc_overall.png|alt=overall]]
+
 Data Catalogue is the central entity of the system; it describes data stored in various databases (like files, relational database tables, time series, etc.). Data description includes details related to the database entity (including the date and time of the file creation, the file extension and suggested software for interpretation, the structure of the database table, like what each column means or similar specific information). It also contains information about the license and additional information (like blog posts relevant to given matters, tags definition, expert opinion, author, maintainer). Each data set can be composed of multiple entities - each with its metadata described above.
 
 Data Catalogue interface allows to download data (if possible), visualize data using various graphics techniques (2D/3D charts, maps), see the data content (for example, table with data, preview), generate links to share data. It also supports advanced search techniques, sorting techniques and filters.
