@@ -20,7 +20,7 @@ This document mainly describes what the envisioned application (Digital Common) 
 Digital Commons is a data management system for public use developed and maintained by the University of Liverpool. The main goal of the project is to provide access to various data sets related to healthcare. Data sources are supposed to be associated with the Liverpool city region (although not exclusively). From the technical perspective, it is a web application that everyone can access and see data sets in a simple, human-readable way, download them and use them under a specific license related to a particular data set. 
 
 ### Referenced documents
-TBD
+Software Requirements Specification (SRS)
 
 ## Current system or situation
 ### General
