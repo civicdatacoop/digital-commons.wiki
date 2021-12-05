@@ -24,7 +24,6 @@ Operational concept document (OpsCon)
 | --- | --- |
 | F10 | The main functional parts of the system shall be data catalogue, blog, and code repository sub-systems. |
 
-{SCHEME}
 ### Blog sub-system
 | ID | Requirement |
 | --- | --- |
