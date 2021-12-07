@@ -112,12 +112,12 @@ Operational concept document (OpsCon)
 | ID | Requirement |
 | --- | --- |
 | U10 | The system front-end shall be optimized for mobile usability following ISO 9241 and ISO 25062 standards. |
-| U11 | The system front-end will meet legal requirements for cookie permissions, privacy statement, and accessibility statement |
+| U20 | The system front-end shall meet legal requirements for cookie permissions, privacy statement, and accessibility statement. |
 
-## Accessibility requirements
+### Accessibility requirements
 | ID | Requirement |
 | --- | --- |
-| U20 | The system front-end shall be optimised for accessibility following the international WCAG 2.1 AA accessibility standard |
+| U30 | The system front-end shall be optimised for accessibility following the international WCAG 2.1 AA accessibility standard. |
 
 ## Interface requirements
 | ID | Requirement |
