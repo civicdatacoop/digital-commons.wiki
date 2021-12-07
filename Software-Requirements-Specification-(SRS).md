@@ -67,7 +67,6 @@ Operational concept document (OpsCon)
 | F310 | The default sorting criterium shall be by name. |
 | F320 | The public interface for browsing of GIT repo shall follow the logic of GitHub or GitLab. |
 | F330 | The searching logic shall perform a full-text search in name, description, tags, authors. |
-| F331 | There should be a plain language description of algorithms and code explaining its purpose and usage to a non-technical audience |
 
 ### Tags
 | ID | Requirement |
@@ -134,7 +133,7 @@ Operational concept document (OpsCon)
 | D40 | The Data Source shall contain a reference to the file; 2D data interpretation info; georeferenced data interpretation info; metadata info if applicable (extension; icon; downloadable flag); external reference to data. |
 | D50 | The 2D data interpretation info shall contain description and name of columns; plottable flag (if true, can draw a chart on column data); preferred chart type for column (portion or trend); data definition (using Avro); default chart configuration. |
 | D60 | The georeferenced data interpretation info shall contain geometry definition: point, set of points, polygon, or multiple polygons. |
-| D70 | The code repository sub-system shall contain the name of a repository, description, tags, authors, and maintainers (type Person), license, date of creation, date of the last update, and link to git source. |
+| D70 | The code repository sub-system shall contain the name of a repository, description, plain-language explanation, tags, authors, and maintainers (type Person), license, date of creation, date of the last update, and link to git source. |
 | D80 | The Person type shall be composed of name, type (organization, individual), external link, description, icon/logo, joined date. |
 
 [[https://github.com/civicdatacoop/digital-commons/blob/main/docs/db_schema.png|alt=db_schema]]
