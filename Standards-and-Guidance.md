@@ -5,7 +5,7 @@ A list of standards and guidance that the application will need to meet.
 ## Technical Standards
 | Name | Description | Link |
 | --- | --- | --- |
-| GraphQL | TBA | TBA |
+| GraphQL | API querying standard | [GraphQL](https://graphql.org) |
 
 ## Accessibility Standards
 | Name | Description | Links and information |
