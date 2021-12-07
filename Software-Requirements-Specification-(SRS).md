@@ -67,6 +67,7 @@ Operational concept document (OpsCon)
 | F310 | The default sorting criterium shall be by name. |
 | F320 | The public interface for browsing of GIT repo shall follow the logic of GitHub or GitLab. |
 | F330 | The searching logic shall perform a full-text search in name, description, tags, authors. |
+| F331 | There should be a plain language description of algorithms and code explaining its purpose and usage to a non-technical audience |
 
 ### Tags
 | ID | Requirement |
