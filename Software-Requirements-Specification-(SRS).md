@@ -136,6 +136,9 @@ Operational concept document (OpsCon)
 | D70 | The code repository sub-system shall contain the name of a repository, description, plain-language explanation, tags, authors, and maintainers (type Person), license, date of creation, date of the last update, and link to git source. |
 | D80 | The Person type shall be composed of name, type (organization, individual), external link, description, icon/logo, joined date. |
 
+### Database table overview
+The following represents the overview of database table content. This is not the ERA model.
+
 [[https://github.com/civicdatacoop/digital-commons/blob/main/docs/db_schema.png|alt=db_schema]]
 
 ## Design constraints
