@@ -40,11 +40,11 @@ Digital Commons represent the system that would change the current undesirable s
 ### General
 The web application has two parts (mods) - the administration interface and the user interface. The administrator interface allows the management of web application content, whereas the user interface is what users can see (user = anonymous people accessing the website, like the broad public). Generally, the administrator interface provides functionality for creating, editing and deleting entities. At the same time, the user interface provides functionality to view entities only.
 
-[[https://github.com/civicdatacoop/digital-commons/blob/main/docs/dc_raw_comp.png|alt=logic]]
+[[https://github.com/civicdatacoop/digital-commons/wiki/files/dc_raw_comp.png|alt=logic]]
 
 The application mainly works as a generic database (represented by file store, data entities using various data systems, etc.) and data catalogue describing these entities. However, it also supports additional functionality, like blog management, a code repository interface, and cataloguing external data sources (specifications without access to underpinning data sources). 
 
-[[https://github.com/civicdatacoop/digital-commons/blob/main/docs/dc_overall.png|alt=overall]]
+[[https://github.com/civicdatacoop/digital-commons/wiki/files/dc_overall.png|alt=overall]]
 
 Data Catalogue is the central entity of the system; it describes data stored in various databases (like files, relational database tables, time series, etc.). Data description includes details related to the database entity (including the date and time of the file creation, the file extension and suggested software for interpretation, the structure of the database table, like what each column means or similar specific information). It also contains information about the license and additional information (like blog posts relevant to given matters, tags definition, expert opinion, author, maintainer). All data set can be composed of multiple entities - each with its metadata described above.
 
