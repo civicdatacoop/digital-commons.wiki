@@ -149,7 +149,7 @@ Operational concept document (OpsCon)
 ### Database table overview
 The following represents the overview of database table content. This is not the ERA model.
 
-[[https://github.com/civicdatacoop/digital-commons/wiki/files/db_schema.png|alt=overall]]
+[![Database overview](https://github.com/civicdatacoop/digital-commons/wiki/files/db_schema.png)](https://github.com/civicdatacoop/digital-commons/wiki/files/db_schema.png)
 
 ## Design constraints
 | ID | Requirement |
