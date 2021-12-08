@@ -144,7 +144,7 @@ Operational concept document (OpsCon)
 | D60 | The georeferenced data interpretation info shall contain geometry definition: point, set of points, polygon, or multiple polygons. |
 | D70 | The code repository sub-system shall contain the name of a repository, description, plain-language explanation, tags, authors, and maintainers (type Person), license, date of creation, date of the last update, and link to git source. |
 | D80 | The Person type shall be composed of name, type (organization, individual), external link, description, icon/logo, joined date. |
-| D90 | The Static Page shall be composed of name, description, body, tags, menu position, menu name, system page flag, parent page. |
+| D90 | The Static Page shall be composed of name, description, body, tags, menu position, menu name, menu ID, system page flag, parent page. |
 
 ### Database table overview
 The following represents the overview of database table content. This is not the ERA model.
