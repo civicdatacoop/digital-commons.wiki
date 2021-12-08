@@ -32,7 +32,7 @@ Operational concept document (OpsCon)
 | F40 | Listing of articles shall support pagination with various page sizes (default 14, optional 25, and 50). |
 | F50 | Filtering criteria shall be by publishing date, date of last update, author(s), tag(s) or any combination. |
 | F60 | Sorting criteria shall be by the date of publishing, by author, by estimated read time (all available in ascending and descending order). |
-| F70 | The default sorting criterium shall be by the date of publishing from newest to oldest. |
+| F70 | The default sorting shall be by the date of publishing from newest to oldest. |
 | F80 | The article detail shall present all data described in Logical Database requirements. |
 | F90 | The searching logic shall perform a full-text search in title, lead, body, authors, and tags. |
 
@@ -44,7 +44,7 @@ Operational concept document (OpsCon)
 | F120 | Listing of entities shall support pagination with various page sizes (default 14, optional 25, and 50). |
 | F130 | Filtering criteria shall be by date of creation, date of last update, author(s), maintainer(s), tag(s) or any combination. |
 | F140 | Sorting criteria shall be by the date of creation, by author, by the maintainer (s) (all available in ascending and descending order). |
-| F150 | The default sorting criterium shall be by the date of creation from newest to oldest. |
+| F150 | The default sorting shall be by the date of creation from newest to oldest. |
 | F160 | The entity detail shall present all data described in Logical Database requirements. |
 | F170 | The underpinning 2D data interpretable using data tables shall be stored using Apache Avro format. |
 | F180 | The 2D data shall support table preview. |
@@ -64,7 +64,7 @@ Operational concept document (OpsCon)
 | F280 | Listing of repositories shall support pagination with various page sizes (default 14, optional 25, and 50). |
 | F290 | Filtering criteria shall be by publishing date, date of last update, author(s), tag(s) or any combination. |
 | F300 | Sorting criteria shall be by the date of publishing, by author, by estimated read time (all available in ascending and descending order). |
-| F310 | The default sorting criterium shall be by name. |
+| F310 | The default sorting shall be by name. |
 | F320 | The public interface for browsing of GIT repo shall follow the logic of GitHub or GitLab. |
 | F330 | The searching logic shall perform a full-text search in name, description, tags, authors. |
 
@@ -100,6 +100,15 @@ Operational concept document (OpsCon)
 | F480 | The admin panel shall provide CRUD operations on blog code repositories. |
 | F490 | The admin panel shall provide CRUD operations on the blog data catalogue. |
 | F500 | The admin panel shall provide CRUD operations on user account management. |
+| F510 | The admin panel shall provide CRUD operations on static pages. |
+
+### Static pages
+| ID | Requirement |
+| --- | --- |
+| F520 | The system front-end shall display menus and sub-menus based on the Static Page database object (display name of item and position). |
+| F530 | The system shall interpret tags as keywords (for meta tags). |
+| F540 | The system shall interpret the body of a standard system page as the content of a concrete website. |
+| F550 | The system static page body shall represent a specific page's unique component defined in the design document. |
 
 ## Performance requirements
 | ID | Requirement |
@@ -135,6 +144,7 @@ Operational concept document (OpsCon)
 | D60 | The georeferenced data interpretation info shall contain geometry definition: point, set of points, polygon, or multiple polygons. |
 | D70 | The code repository sub-system shall contain the name of a repository, description, plain-language explanation, tags, authors, and maintainers (type Person), license, date of creation, date of the last update, and link to git source. |
 | D80 | The Person type shall be composed of name, type (organization, individual), external link, description, icon/logo, joined date. |
+| D90 | The Static Page shall be composed of name, description, body, tags, menu position, menu name, system page flag, parent page. |
 
 ### Database table overview
 The following represents the overview of database table content. This is not the ERA model.
